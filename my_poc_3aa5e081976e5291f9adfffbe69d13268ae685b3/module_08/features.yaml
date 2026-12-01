@@ -1,0 +1,6 @@
+- business_value: 1
+  effort: 1
+  headline: View available gigs
+  feature: feature_01
+  effort_why: Matches core listing view functionality
+  value_why: Enables Tom to see jobs, but limited revenue impact alone
