@@ -1,0 +1,14 @@
+- so_that: Help Tom post small jobs quickly so he can finish client projects on time.
+  as_a: Small business owner
+  headline: ''
+  i_want: A simple form where Tom can post jobs.
+- so_that: Match Tom with skilled local workers so he can save time finding help.
+  as_a: Small business owner
+  headline: ''
+  i_want: 🤖 AI matches workers based on skills, location, and availability.
+- so_that: >-
+    Let Tom choose a worker and approve completed work so projects stay on
+    schedule.
+  as_a: Small business owner
+  headline: ''
+  i_want: 👤 Tom accepts a worker and approves payment after the job is done.
